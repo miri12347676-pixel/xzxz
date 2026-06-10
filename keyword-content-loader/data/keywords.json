@@ -1,0 +1,52 @@
+{
+  "javascript": [
+    "https://raw.githubusercontent.com/getify/You-Dont-Know-JS/master/README.md",
+    "https://raw.githubusercontent.com/airbnb/javascript/master/README.md",
+    "https://raw.githubusercontent.com/leonardomso/33-js-concepts/master/README.md"
+  ],
+  "python": [
+    "https://raw.githubusercontent.com/python/peps/master/pep-0008.txt",
+    "https://raw.githubusercontent.com/realpython/python-guide/master/README.rst"
+  ],
+  "cats": [
+    "https://api.thecatapi.com/v1/images/search?mime_types=jpg,png",
+    "https://raw.githubusercontent.com/mtdvio/every-programmer-should-know/master/README.md",
+    "https://gist.githubusercontent.com/matthras/keanu-reeves-quotes/raw/cats.txt",
+    "https://raw.githubusercontent.com/iamcal/funny-cat-photos/master/README.md"
+  ],
+  "dogs": [
+    "https://api.thedogapi.com/v1/images/search?mime_types=jpg,png",
+    "https://raw.githubusercontent.com/jessicagrabowski/30-days-of-dogs/master/README.md",
+    "https://gist.githubusercontent.com/dogfacts/dog-breeds/raw/breeds.txt"
+  ],
+  "kittens": [
+    "https://api.thecatapi.com/v1/images/search?mime_types=jpg,png&limit=5",
+    "https://raw.githubusercontent.com/andyli/kittens/master/README.md",
+    "https://gist.githubusercontent.com/catfacts/funny-cat-names/raw/names.txt"
+  ],
+  "puppies": [
+    "https://api.thedogapi.com/v1/images/search?mime_types=jpg,png&limit=5",
+    "https://raw.githubusercontent.com/puppy-database/awesome-puppy-photos/main/README.md"
+  ],
+  "funny cats": [
+    "https://cataas.com/cat/says/funny",
+    "https://raw.githubusercontent.com/alexwaibel/keyboard-cat/master/README.md",
+    "https://gist.githubusercontent.com/cat-lovers/funny-cat-facts/raw/facts.json"
+  ],
+  "cute dogs": [
+    "https://placedog.net/500/500",
+    "https://raw.githubusercontent.com/dog-api/dog-api-docs/master/README.md"
+  ],
+  "cat photos": [
+    "https://cataas.com/cat",
+    "https://cataas.com/cat/gif",
+    "https://random.cat/meow",
+    "https://aws.random.cat/meow"
+  ],
+  "dog photos": [
+    "https://random.dog/woof.json",
+    "https://dog.ceo/api/breeds/image/random",
+    "https://images.dog.ceo/breeds/hound-afghan/n02088094_1003.jpg"
+  ]
+}
+

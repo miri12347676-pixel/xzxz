@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Загрузчик контента - Котики и Собачки </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1> Загрузчик контента </h1>
+        
+        <div class="section">
+            <h2> Быстрый доступ </h2>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+                <button onclick="quickSearch('cats')"> Котики</button>
+                <button onclick="quickSearch('dogs')"> Собачки</button>
+                <button onclick="quickSearch('kittens')"> Котята</button>
+                <button onclick="quickSearch('puppies')"> Щенки</button>
+                <button onclick="quickSearch('cat photos')"> Фото котиков</button>
+                <button onclick="quickSearch('dog photos')"> Фото собачек</button>
+                <button onclick="quickRandomCat()"> Случайный котик</button>
+                <button onclick="quickRandomDog()"> Случайная собачка</button>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2> Поиск по ключевому слову</h2>
+            <div class="input-group">
+                <input type="text" id="keywordInput" placeholder="Введите ключевое слово (cats, dogs, javascript, python...)">
+                <button id="searchBtn"> Найти</button>
+            </div>
+            <div id="urlsList" class="urls-list"></div>
+            <div id="searchError" class="error-message"></div>
+        </div>
+        
+        <div class="section" id="downloadStatus" style="display:none;">
+            <h2> Статус загрузки</h2>
+            <div class="progress-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            <div id="sizeInfo" class="size-info"></div>
+            <div id="downloadError" class="error-message"></div>
+        </div>
+        
+        <div class="section" id="savedContentSection" style="display:none;">
+            <h2> Сохраненный контент (оффлайн)</h2>
+            <div id="savedList" class="saved-list"></div>
+        </div>
+        
+        <div class="section" id="contentViewer" style="display:none;">
+            <h2> Просмотр контента</h2>
+            <div id="contentDisplay" class="content-display"></div>
+            <button onclick="closeViewer()" style="margin-top: 15px; width: 100%;">Закрыть</button>
+        </div>
+    </div>
+    
+    <div class="status-indicator" id="statusIndicator"></div>
+    
+    <script src="client.js"></script>
+</body>
+</html>
